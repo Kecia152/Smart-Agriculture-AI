@@ -1,0 +1,41 @@
+# Virtual environment
+venv/
+.venv/
+model/yield_model.pkl
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# VS Code
+.vscode/
+
+# macOS
+.DS_Store
+
+# Databases
+*.db
+*.sqlite3
+
+# Uploaded images
+static/uploads/
+uploads/
+
+# Logs
+*.log
+
+*.code-workspace
+.vscode/
+.DS_Store
+
+model/yield_model.pkl
+# ML model files
+*.pkl
+*.h5
+*.keras
+
+# Model folders
+model/
+ai/models/

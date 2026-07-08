@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Irrigation AI Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/ai_style.css') }}">
+</head>
+<body>
+
+<!-- Main Container --> 
+
+<div class="top-bar">
+    <h1>🌱 Smart Farming AI Assistant</h1>
+    <p>Ask about crops, irrigation, diseases, weather and farming.</p>
+</div>
+
+<div class="main-container">
+
+
+<div class="chat-card">
+
+    <textarea id="text"
+        placeholder="Ask anything about farming..."></textarea>
+
+    <div class="buttons">
+        <button onclick="startVoice()">🎤 Speak</button>
+        <button onclick="askAI()">✨ Ask AI</button>
+        <button onclick="stopSpeaking()">⏹ Stop</button>
+        <button onclick="window.location.href='/history-page'">
+            📜 History
+        </button>
+    </div>
+
+    <div id="reply"></div>
+
+    <div class="info-box">
+    <b>💡 Try asking:</b>
+    <ul>
+        <li>Recommend a crop for N=90, P=40, K=40...</li>
+        <li>How much water does wheat need?</li>
+        <li>How can I prevent leaf blight?</li>
+        <li>What are today's farming best practices?</li>
+    </ul>
+</div>
+
+
+</div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/ai_script.js') }}"></script>
+</body>
+</html>
