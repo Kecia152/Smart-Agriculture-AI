@@ -1,86 +1,62 @@
 # Smart Agriculture AI System
 
-An AI-powered smart agriculture decision-support platform designed to help farmers make data-driven decisions using Machine Learning, Deep Learning, and Generative AI technologies.
+An AI-powered smart agriculture web application that assists farmers with agricultural decision-making using Machine Learning, Deep Learning, and Generative AI.
+The platform combines multiple agriculture-focused modules into a single Flask application, including crop recommendation, irrigation guidance, crop disease detection, yield prediction, market price forecasting, subsidy information, and an AI assistant. The main focus is to combine multiple features into a single platform to support better farming decisions for an entire community.
 
-The system provides intelligent solutions for crop recommendation, irrigation guidance, crop disease detection, yield prediction, market price forecasting, subsidy information, and an AI-based agricultural assistant through a unified web application.
+---
 
 ## Features
 
-### Agricultural Decision Support
-- Crop Recommendation based on soil and environmental parameters
-- Smart Irrigation Advisory
-- Crop Yield Prediction
-- Agricultural Market Price Forecasting
-- Government Subsidy Information Module
-
-### Crop Disease Detection
-- Deep learning-based crop disease identification using leaf images
-- Image upload-based disease prediction
-- Disease classification with confidence scores
-
-### AI Farming Assistant
-- Generative AI-powered agricultural chatbot
-- Powered by Groq API
-- Natural language interaction for farming-related queries
-- Multilingual conversation support
-- Voice input and speech response support
-- Chat history management
-
-### User Management
-- User registration and authentication
-- User dashboard
-- Activity history tracking
-- Admin management functionality
-
-## Machine Learning and AI Models
-
 ### Crop Recommendation
-- Model: Random Forest Classifier
-- Input Parameters:
-  - Nitrogen (N)
-  - Phosphorus (P)
-  - Potassium (K)
-  - Temperature
-  - Humidity
-  - Soil pH
-  - Rainfall
+- Suggests suitable crops based on soil and environmental parameters.
+- Uses a trained machine learning model
+- like Random Forest Classifier for prediction.
 
-- Output:
-  - Recommended crops
+### Irrigation Guidance
+- Provides irrigation recommendations based on agricultural input parameters.
 
 ### Crop Disease Detection
-- Model: EfficientNet-based Deep Learning Model
-- Input:
-  - Crop leaf images
-
-- Output:
-  - Disease classification with confidence score
-
-### Market Price Forecasting
-- Models:
-  - LSTM Time Series Model
-  - ARIMA Forecasting
-
-- Output:
-  - Future commodity price trends
+- Detects crop diseases from uploaded leaf images.
+- Displays the predicted disease along with the model's confidence.
+- Uses CNN-based disease classification model (EfficientNet)
 
 ### Yield Prediction
-- Machine Learning-based yield prediction model
-- Estimates crop production based on agricultural parameters
+- Estimates crop yield using trained prediction models.
+- Inputs: crop name, location, past mandi prices, arrivals
+- expected price trends for better selling decisions
+
+### Market Price Forecasting
+- Forecasts agricultural commodity prices using historical market data.
+
+### Government Subsidy Information
+- Provides information about available agricultural subsidy schemes and redirects to the actual sites.
+
+### AI Farming Assistant
+- AI-powered chatbot built using the Groq API.
+- Answers general agriculture-related questions.
+- Supports multilingual conversations.
+
+### User and Admin Management
+- User registration and login.
+- Admin login and dashboard.
+- User activity tracking.
+- Admin view
+
+---
 
 ## Technology Stack
 
 ### Backend
 - Python
 - Flask
-- SQLAlchemy
+
 
 ### Frontend
 - HTML
 - CSS
 - JavaScript
 
-### Machine Learning and Data Processing
+### Machine Learning & AI
 - Scikit-learn
 - TensorFlow
 - Keras
@@ -93,121 +69,96 @@ The system provides intelligent solutions for crop recommendation, irrigation gu
 ### Generative AI
 - Groq API
 
-## System Architecture
-
-The system follows a modular architecture:
-
-### User Interface Layer
-Provides a farmer-friendly interface for:
-- Entering agricultural details
-- Uploading crop images
-- Viewing AI predictions
-- Interacting with the AI assistant
-
-### Application Layer
-Developed using Flask and responsible for:
-- Handling user requests
-- Managing application logic
-- Connecting frontend with AI/ML modules
-
-### AI/ML Layer
-Contains trained models for:
-- Crop recommendation
-- Disease detection
-- Irrigation guidance
-- Yield prediction
-- Market forecasting
-
-### Data Layer
-Manages:
-- User information
-- Prediction history
-- Chat history
-- Agricultural datasets
+---
 
 ## Project Structure
 
 ```
 Smart-Agriculture-AI/
 │
-├── ai/                         # AI modules
-├── model/                      # Trained model files
-├── static/                     # CSS, JavaScript and images
-├── templates/                  # Flask HTML templates
-├── utils/                      # Utility functions
+├── ai/
+├── model/
+├── static/
+├── templates/
+├── utils/
 │
-├── app.py                      # Main Flask application
-├── requirements.txt            # Project dependencies
-├── train_yield_model.py        # Yield model training
-├── lstm_train.py               # LSTM model training
-├── subsidies.json              # Subsidy information
+├── app.py
+├── requirements.txt
+├── train_yield_model.py
+├── lstm_train.py
+├── create_admin.py
+├── subsidies.json
 └── README.md
 ```
 
-## Installation and Setup
+---
 
-### Clone Repository
+## Installation
+
+Clone the repository:
 
 ```bash
 git clone https://github.com/Kecia152/Smart-Agriculture-AI.git
 ```
 
-### Navigate to Project Directory
+Move into the project directory:
 
 ```bash
 cd Smart-Agriculture-AI
 ```
 
-### Install Dependencies
+Install the required dependencies:
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### Configure Environment Variables
-
-Create a `.env` file:
+Create a `.env` file and add your API key:
 
 ```
-GROQ_API_KEY=your_api_key_here
+GROQ_API_KEY=your_api_key
 ```
 
-### Run Application
+Run the application:
 
 ```bash
 python app.py
 ```
 
-Open:
+Open your browser and visit:
 
 ```
 http://127.0.0.1:5000
 ```
 
-## Results
+---
 
-The implemented models achieved:
+## Modules Included
 
-- Crop Recommendation:
-  - Accuracy: 99.31%
+- Crop Recommendation
+- Irrigation Recommendation
+- Crop Disease Detection
+- Yield Prediction
+- Market Price Forecasting
+- AI Chat Assistant
+- Government Subsidy Information
+- User Authentication
+- Admin Dashboard
 
-- Crop Disease Detection:
-  - Test Accuracy: approximately 95%
+---
 
-- Market Price Forecasting:
-  - LSTM-based forecasting evaluated using MAE, RMSE, and MAPE metrics
+## Future Improvements
 
-The system demonstrates the application of Artificial Intelligence for improving agricultural decision-making and providing accessible farming support.
+- Integration with IoT-based sensors
+- Improved forecasting models
+- Mobile application support
+- Enhanced multilingual capabilities
+- Expanded agricultural datasets
 
-## Future Enhancements
-
-- IoT sensor integration for real-time field monitoring
-- Weather API integration
-- Automated irrigation control
-- Mobile application development
-- Larger real-world agricultural datasets
-- Improved personalized recommendations
+---
 
 ## Author
 
 Kecia Tamhane
+
+B.Tech Computer Science Engineering
